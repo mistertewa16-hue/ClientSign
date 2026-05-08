@@ -1,0 +1,4 @@
+.csign-status{padding:3px 8px;border-radius:4px;color:#111;font-weight:600;text-transform:capitalize}
+.csign-status-pending{background:#FDE68A}
+.csign-status-approved{background:#86EFAC}
+.csign-status-changes_requested{background:#FCA5A5}
