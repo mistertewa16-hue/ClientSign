@@ -1,0 +1,10 @@
+.csign-bar{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -2px 10px rgba(0,0,0,.12);padding:12px 16px;z-index:999999;font-family:inherit}
+.csign-left{color:#6b7280;margin-bottom:8px}
+.csign-right{display:flex;gap:8px;flex-wrap:wrap}
+.csign-bar button{border:none;padding:10px 14px;color:#fff;cursor:pointer;border-radius:6px}
+.csign-btn-approve{background:#16a34a}
+.csign-btn-changes{background:#dc2626}
+.csign-btn-submit{background:var(--csign-btn-color,#2563EB)}
+.csign-comment-wrap{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.csign-comment-wrap textarea{min-height:80px;padding:8px}
+.csign-msg{margin-top:10px;color:#111;font-weight:600}
